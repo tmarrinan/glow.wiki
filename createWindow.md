@@ -1,5 +1,5 @@
 ### Method ###
-createWindow
+createWindow &mdash; creates a new window with an OpenGL context
 
 ### Specification ###
 ```
