@@ -8,5 +8,24 @@ int createWindow(std::string title,
                  int y,
                  unsigned int width,
                  unsigned int height,
-                 unsigned int windowtype);
+                 unsigned int windowType);
 ```
+
+### Parameters ###
+*title*
+* here
+
+*x*
+* here
+
+*y*
+* here
+
+*width*
+* here
+
+*height*
+* here
+
+*windowType*
+* here
