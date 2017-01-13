@@ -29,3 +29,15 @@ int createWindow(std::string title,
 
 *windowType*
 * here
+
+### Example ###
+```
+glow *gl = new glow();
+...
+int win = gl->createWindow("My Window",
+                           GLOW_CENTER_HORIZONTAL,
+                           GLOW_CENTER_VERTICAL,
+                           800,
+                           640,
+                           GLOW_WINDOW_BASE);
+```
