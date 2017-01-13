@@ -1,5 +1,5 @@
 ### Method ###
-initialize
+initialize &mdash; initializes GLOW and specifies the desired OpenGL context version
 
 ### Specification ###
 ```
@@ -21,3 +21,11 @@ void initialize(unsigned int profile,
 
 *flags*
 * here
+
+### Example ###
+```
+glow *gl = new glow();
+...
+gl->initialize(GLOW_OPENGL_LEGACY, 0, 0, GLOW_FLAGS_NONE);
+//gl->initialize(GLOW_OPENGL_CORE, 3, 2, GLOW_FLAGS_NONE);
+```
